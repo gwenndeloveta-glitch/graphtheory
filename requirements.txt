@@ -1,0 +1,7 @@
+streamlit
+networkx
+matplotlib
+plotly
+pandas
+folium
+streamlit-folium
